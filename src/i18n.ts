@@ -15,6 +15,12 @@ const messages = {
 		helpPrompt: "Womit kann ich helfen?",
 		askAnything: "Frag mich...",
 	},
+	pt_BR: {
+		uploadingArtifacts: "Enviando artefatos",
+		thinking: "Pensando...",
+		helpPrompt: "Com o que posso ajudar?",
+		askAnything: "Pergunte qualquer coisa...",
+	}
 };
 
 const i18n = createI18n({
